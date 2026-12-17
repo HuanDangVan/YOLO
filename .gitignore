@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runs/
+Video giao thông/
+*.mp4
+*.avi
+*.mov
+*.log
