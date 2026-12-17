@@ -1,0 +1,14 @@
+
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Ambulance', 'Bus', 'Car', 'Motorcycle', 'Truck']
+
+roboflow:
+  workspace: 26s-workspace-041ed
+  project: traffic-detection-petag
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/26s-workspace-041ed/traffic-detection-petag/dataset/3
